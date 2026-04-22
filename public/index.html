@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>To-do list</title>
+</head>
+<body class="todo-page d-flex align-items-center min-vh-100 py-5">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <main class="container">
+        <section class="todo-shell mx-auto p-4 p-md-5">
+            <header class="mb-4 text-center">
+                <p class="eyebrow mb-2">Productivity Board</p>
+                <h1 class="display-6 fw-bold m-0">To Do List</h1>
+            </header>
+
+            <div id="pupUp-box" class="d-none todo-popup align-items-center mb-4">
+                <form id="pupUp" class="w-100 row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold" for="day">Date</label>
+                        <input class="form-control" type="date" id="day" name="date" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold" for="time-todo">Deadline time</label>
+                        <input class="form-control" type="time" id="time-todo" name="time" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold" for="whattodo">Task</label>
+                        <input class="form-control" type="text" id="whattodo" name="TODO" placeholder="Write project report" required>
+                    </div>
+                    <div class="col-12 d-flex gap-2 align-items-center">
+                        <button id="doneBtn" class="btn btn-primary px-4" type="submit">Save task</button>
+                        <p id="error-message" class="text-danger m-0"></p>
+                    </div>
+                </form>
+            </div>
+
+            <div id="todo-box" class="todo-list-wrap">
+                <div id="todo-box-form" class="d-flex flex-column gap-2"></div>
+            </div>
+
+            <button id="add" class="btn btn-lg btn-outline-light w-100 mt-4">Add thing to do</button>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="functions.js"></script>
+</body>
+</html>
